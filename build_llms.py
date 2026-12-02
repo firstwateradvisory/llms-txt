@@ -39,7 +39,7 @@ SERVICES = [
     ("Strategy and stakeholder alignment", "/services/strategy-alignment", "Builds a shared understanding of strategy so decisions hold through a listing, succession, merger or new leader."),
     ("Category positioning and brand architecture", "/services/brand-architecture", "Brand architecture and portfolio strategy for groups, family conglomerates, sovereign and institutional brands, from positioning to governance."),
     ("Brand transformation management", "/services/brand-transformation", "Brand transformation for organisations in growth, change or renewal, with brand governance held at the leadership table."),
-    ("CQ leadership workshop", "/services/cq-leadership-workshop", "A data-led workshop led by Dan Dimmock that restores clarity for leadership teams at critical moments, measured first with the Clarity Intelligence score."),
+    ("Brand leadership workshops", "/services/cq-leadership-workshop", "A data-led workshop led by Dan Dimmock that restores clarity for leadership teams at critical moments, measured first with the Clarity Intelligence score."),
 ]
 
 ABOUT = [

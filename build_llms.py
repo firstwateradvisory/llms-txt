@@ -45,7 +45,7 @@ ABOUT = [
     ("Dan Dimmock FRSA", "/about/dan-dimmock", "Background, career, boards and ventures, practice, education and awards."),
     ("Book a call with Dan Dimmock", "/about/dan-dimmock/book-a-call", "Booking page for a call."),
     ("Contact", "/contact", "Contact Firstwater Advisory in Dubai. Dan Dimmock replies personally."),
-    ("FAQ", "/faq", "Common questions about Firstwater Advisory, the Fractional CBO service, CQiO and Truefold."),
+    ("FAQ", "/faq", "Common questions about Firstwater Advisory, Brand Code, the Fractional CBO service, CQiO, Truefold and brand architecture."),
 ]
 
 POLICIES = [

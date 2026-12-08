@@ -19,7 +19,7 @@ FEATURED_INSIGHTS = 12
 
 HEAD = """# Firstwater Advisory
 
-> Firstwater Advisory is a board-level corporate brand consultancy based in Dubai, founded in 2015 by Dan Dimmock FRSA. It does everything a brand consultancy does, with the strategy and governance to make it hold, measured with CQ. It works with CEOs and executive teams, including through a Fractional Chief Brand Officer service, the CQiO Clarity Intelligence platform and Truefold.
+> Firstwater Advisory is a board-level corporate brand consultancy based in Dubai, founded in 2015 by Dan Dimmock FRSA. It does everything a brand consultancy does, with the strategy and governance to make it hold, measured with CQ. It works with CEOs and executive teams, including through Brand Code, a Fractional Chief Brand Officer service, the CQiO Clarity Intelligence platform and Truefold.
 
 Key facts:
 
@@ -33,13 +33,11 @@ Key facts:
 """
 
 SERVICES = [
-    ("Fractional Chief Brand Officer", "/services/fractional-cbo", "A Fractional Chief Brand Officer joins your leadership table for a set mandate, setting brand direction and governance through change. Led by Dan Dimmock."),
+    ("Brand Code", "/services/brand-code", "The leadership-approved record of every component of a brand, written so people and AI agents work from the same decisions. Part of CQ."),
+    ("Brand leadership and Fractional Chief Brand Officer", "/services/brand-leadership", "Keeps the Brand Code alive once it is signed: a Fractional Chief Brand Officer at the leadership table, brand transformation management, and management training and alignment. Led by Dan Dimmock."),
     ("CQiO Clarity Intelligence platform", "/services/cqio", "Measures how strategy is understood across every entity, level and region: where it lands, where it drifts and what to do."),
     ("Truefold brand system", "/services/truefold", "Keeps an organisation's facts, voice, look and experience consistent everywhere, built from what it already has and run as a service."),
-    ("Strategy and stakeholder alignment", "/services/strategy-alignment", "Builds a shared understanding of strategy so decisions hold through a listing, succession, merger or new leader."),
     ("Category positioning and brand architecture", "/services/brand-architecture", "Brand architecture and portfolio strategy for groups, family conglomerates, sovereign and institutional brands, from positioning to governance."),
-    ("Brand transformation management", "/services/brand-transformation", "Brand transformation for organisations in growth, change or renewal, with brand governance held at the leadership table."),
-    ("Brand leadership workshops", "/services/brand-leadership-workshops", "A data-led workshop led by Dan Dimmock that restores clarity for leadership teams at critical moments, measured first with the Clarity Intelligence score."),
 ]
 
 ABOUT = [

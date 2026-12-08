@@ -1,6 +1,6 @@
 # Firstwater Advisory
 
-> Firstwater Advisory is a board-level corporate brand consultancy based in Dubai, founded in 2015 by Dan Dimmock FRSA. It does everything a brand consultancy does, with the strategy and governance to make it hold, measured with CQ. It works with CEOs and executive teams, including through a Fractional Chief Brand Officer service, the CQiO Clarity Intelligence platform and Truefold.
+> Firstwater Advisory is a board-level corporate brand consultancy based in Dubai, founded in 2015 by Dan Dimmock FRSA. It does everything a brand consultancy does, with the strategy and governance to make it hold, measured with CQ. It works with CEOs and executive teams, including through Brand Code, a Fractional Chief Brand Officer service, the CQiO Clarity Intelligence platform and Truefold.
 
 Key facts:
 
@@ -12,13 +12,11 @@ Key facts:
 
 ## Services
 
-- [Fractional Chief Brand Officer](https://firstwateradvisory.com/services/fractional-cbo): A Fractional Chief Brand Officer joins your leadership table for a set mandate, setting brand direction and governance through change. Led by Dan Dimmock.
+- [Brand Code](https://firstwateradvisory.com/services/brand-code): The leadership-approved record of every component of a brand, written so people and AI agents work from the same decisions. Part of CQ.
+- [Brand leadership and Fractional Chief Brand Officer](https://firstwateradvisory.com/services/brand-leadership): Keeps the Brand Code alive once it is signed: a Fractional Chief Brand Officer at the leadership table, brand transformation management, and management training and alignment. Led by Dan Dimmock.
 - [CQiO Clarity Intelligence platform](https://firstwateradvisory.com/services/cqio): Measures how strategy is understood across every entity, level and region: where it lands, where it drifts and what to do.
 - [Truefold brand system](https://firstwateradvisory.com/services/truefold): Keeps an organisation's facts, voice, look and experience consistent everywhere, built from what it already has and run as a service.
-- [Strategy and stakeholder alignment](https://firstwateradvisory.com/services/strategy-alignment): Builds a shared understanding of strategy so decisions hold through a listing, succession, merger or new leader.
 - [Category positioning and brand architecture](https://firstwateradvisory.com/services/brand-architecture): Brand architecture and portfolio strategy for groups, family conglomerates, sovereign and institutional brands, from positioning to governance.
-- [Brand transformation management](https://firstwateradvisory.com/services/brand-transformation): Brand transformation for organisations in growth, change or renewal, with brand governance held at the leadership table.
-- [Brand leadership workshops](https://firstwateradvisory.com/services/brand-leadership-workshops): A data-led workshop led by Dan Dimmock that restores clarity for leadership teams at critical moments, measured first with the Clarity Intelligence score.
 
 ## Methodology
 
@@ -46,6 +44,7 @@ Key facts:
 ## Insights
 
 - [Clarity Intelligence essays](https://firstwateradvisory.com/insights): Short essays by Dan Dimmock for CEOs and executive teams on brand governance, strategic clarity and reputation in the age of AI.
+- [You can’t encode what you haven’t decided](https://firstwateradvisory.com/insights/you-cant-encode-what-you-havent-decided): The agentic marketing organisation runs on a brand code. Most executive teams haven’t agreed what goes in it.
 - [Your incentives are your real strategy](https://firstwateradvisory.com/insights/your-incentives-are-your-real-strategy): A strategy can be clear, well argued and fully signed off, and still lose to the pay plan. How to find where incentives pull against strategy, and fix it before launch.
 - [Brand growth is a governance problem](https://firstwateradvisory.com/insights/brand-growth-is-a-governance-problem): The best marketing evidence assumes brands can hold a course for years. Most organisations can't, and the reason is governance, not media planning.
 - [Part I: Clarity as a competitive advantage](https://firstwateradvisory.com/insights/clarity-as-a-competitive-advantage): How organisational coherence drives performance, reduces churn and creates sustainable advantage.
@@ -57,10 +56,10 @@ Key facts:
 - [Brand in the age of AI](https://firstwateradvisory.com/insights/brand-in-the-age-of-ai): Corporate and institutional reputation as system design.
 - [Between belief and ability lies the system that makes or breaks change](https://firstwateradvisory.com/insights/between-belief-and-ability-lies-the-system-that-makes-or-breaks-change): The moment people stop believing and start guessing what to do.
 - [Rethinking performance management through structural clarity](https://firstwateradvisory.com/insights/rethinking-performance-management-through-structural-clarity): Why clarity determines performance effectiveness.
-- [At critical inflection points, clarity becomes the strategy](https://firstwateradvisory.com/insights/at-critical-inflection-points-clarity-becomes-the-strategy): Every organisation eventually reaches a point when the old rules no longer work.
 
 ## Optional
 
+- [At critical inflection points, clarity becomes the strategy](https://firstwateradvisory.com/insights/at-critical-inflection-points-clarity-becomes-the-strategy): Every organisation eventually reaches a point when the old rules no longer work.
 - [Why most corporate identity work fails before design begins](https://firstwateradvisory.com/insights/why-most-identity-work-fails): How clarity diagnostics protect designers, clients and outcomes.
 - [Creativity after clarity: why strong organisations stop confusing change with movement](https://firstwateradvisory.com/insights/creativity-after-clarity): Creativity in the Gulf's distinct cultural and reputational context.
 - [Why your board’s strategy review is asking the wrong questions](https://firstwateradvisory.com/insights/why-your-boards-strategy-review-is-asking-the-wrong-questions): Why governing clarity, not just plans and performance, determines whether strategy is executed.

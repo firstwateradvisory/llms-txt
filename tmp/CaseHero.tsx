@@ -128,7 +128,9 @@ export default function CaseHero(props) {
                     pointerEvents: "none",
                     background: narrow
                         ? "rgba(14,14,16,0.72)"
-                        : "linear-gradient(90deg, rgba(14,14,16,0.75) 0%, rgba(14,14,16,0.55) 38%, rgba(14,14,16,0) 62%)",
+                        : width < 1200
+                          ? "linear-gradient(90deg, rgba(14,14,16,0.8) 0%, rgba(14,14,16,0.7) 62%, rgba(14,14,16,0) 95%)"
+                          : "linear-gradient(90deg, rgba(14,14,16,0.75) 0%, rgba(14,14,16,0.55) 38%, rgba(14,14,16,0) 62%)",
                 }}
             />
             <div

@@ -20,7 +20,7 @@
 ## Rules for the content
 
 - British English, no em dashes. Contractions are fine.
-- CQ = Clarity Intelligence (never "Clarity Quotient"). CQ scores are out of 100, no %. CQiO = "the Clarity Intelligence platform".
+- CQ = Clarity Intelligence, the methodology (never "Clarity Quotient"). CQi = Clarity Quotient Index, the score. AQi = Alignment Quotient Index, which sits alongside CQi. CQ scores are out of 100, no %. CQiO = "the Clarity Intelligence platform".
 - Licence wording: "developed by Dan Dimmock and used under licence by Firstwater Advisory".
 - Dan's title: "Principal, Chief Brand Officer and Advisor". Dubai is the only office.
 - No client fees, purchase orders, competitor scores or prices. Mention Firstwater only, no other firms Dan is linked to.

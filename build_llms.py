@@ -37,7 +37,7 @@ SERVICES = [
     ("Brand leadership and Fractional Chief Brand Officer", "/services/brand-leadership", "Keeps the Brand Code alive once it is signed: a Fractional Chief Brand Officer at the leadership table, brand transformation management, and management training and alignment. Led by Dan Dimmock."),
     ("CQiO Clarity Intelligence platform", "/services/cqio", "Measures how strategy is understood across every entity, level and region: where it lands, where it drifts and what to do."),
     ("Truefold brand system", "/services/truefold", "Keeps an organisation's facts, voice, look and experience consistent everywhere, built from what it already has and run as a service."),
-    ("Brand glocalisation", "/services/brand-glocalisation", "For global businesses coming into the Gulf, and Gulf businesses going abroad: deciding what stays the same everywhere and what changes for the market, written down once in English and, where the market needs it, Arabic. Run as a Brand Code market sprint."),
+    ("Brand localisation", "/services/brand-localisation", "For global businesses coming into the Gulf, and Gulf businesses going abroad: deciding what stays the same everywhere and what changes for the market, written down once in English and, where the market needs it, Arabic. Run as a Brand Code market sprint."),
     ("Strategic positioning and brand architecture", "/services/brand-architecture", "Brand architecture and portfolio strategy for groups, family conglomerates, sovereign and institutional brands, from positioning to governance."),
 ]
 
